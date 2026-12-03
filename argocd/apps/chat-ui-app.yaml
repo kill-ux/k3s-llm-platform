@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://github.com/kill-ux/k3s-llm-platform.git
     targetRevision: HEAD
-    path: apps/chat-ui
+    path: apps/chat-ui/k8s
   destination:
     server: https://kubernetes.default.svc
     namespace: llm
