@@ -5,8 +5,8 @@ metadata:
   namespace: argocd
 spec:
   project: default
-  source: 
-    repoUrl: https://github.com/kill-ux/k3s-llm-platform.git
+  source:
+    repoURL: https://github.com/kill-ux/k3s-llm-platform.git
     targetRevision: HEAD
     path: apps/chat-ui
   destination:
