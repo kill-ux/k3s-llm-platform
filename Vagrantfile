@@ -20,8 +20,8 @@ Vagrant.configure("2") do |config|
   config.vm.network "private_network", ip: MASTER_IP
   config.vm.provider "virtualbox" do |vb|
     vb.name = "master"
-    vb.memory = "2048"
-    vb.cpus = 2
+    vb.memory = "5048"
+    vb.cpus = 6
   end
 
 
