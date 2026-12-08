@@ -17,6 +17,7 @@ spec:
           adminPassword: admin
           defaultDashboardsTimezone: browser
         prometheus:
+          enabled: true
           prometheusSpec:
             retention: 3d
             serviceMonitorSelectorNilUsesHelmValues: false
