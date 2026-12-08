@@ -36,14 +36,14 @@ spec:
                   resources:
                     requests:
                       storage: 5Gi
-            kubeEtcd:
-              enabled: false
-            kubeControllerManager:
-              enabled: false
-            kubeScheduler:
-              enabled: false
-            kubeProxy:
-              enabled: false
+        kubeEtcd:
+          enabled: false
+        kubeControllerManager:
+          enabled: false
+        kubeScheduler:
+          enabled: false
+        kubeProxy:
+          enabled: false
 
   destination:
     server: https://kubernetes.default.svc
